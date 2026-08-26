@@ -1,0 +1,9 @@
+# Normalize line endings; keep binary assets as plain git blobs (no Git LFS —
+# the whole repo is a few MB, LFS would only add a setup step that can break
+# a deploy if it isn't configured on the remote/CI).
+* text=auto eol=lf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.svg text eol=lf
+*.ico binary
